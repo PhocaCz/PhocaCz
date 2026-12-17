@@ -20,12 +20,13 @@ Open collaboration is highly valued. Whether it involves fixing a bug, suggestin
 | Repository | Description | Stars |
 | --- | --- | --- |
 | [PhocaCart](https://github.com/PhocaCz/PhocaCart) | Phoca Cart is Joomla! CMS extension. Component - e-commerce solution for Joomla! CMS | ⭐ 35 |
-| [PhocaDownload](https://github.com/PhocaCz/PhocaDownload) | Phoca Download is Joomla! CMS extension. Component which displays downloadable documents on website. | ⭐ 12 |
-| [PhocaGallery](https://github.com/PhocaCz/PhocaGallery) | Phoca Gallery is Joomla! CMS extension. Component which displays image gallery on website. | ⭐ 10 |
+| [PhocaDownload](https://github.com/PhocaCz/PhocaDownload) | Phoca Download is Joomla! CMS extension. Component which displays downloadable documents on website. | ⭐ 13 |
+| [PhocaGallery](https://github.com/PhocaCz/PhocaGallery) | Phoca Gallery is Joomla! CMS extension. Component which displays image gallery on website. | ⭐ 11 |
 | [PhocaOpenGraphSystemPlugin](https://github.com/PhocaCz/PhocaOpenGraphSystemPlugin) | Phoca Open Graph System Plugin is Joomla! CMS extension. Plugin which adds open graph information into website (except article sites - see Phoca Open Graph Content Plugin). | ⭐ 8 |
 | [PhocaOpenGraphPlugin](https://github.com/PhocaCz/PhocaOpenGraphPlugin) | Phoca Open Graph Plugin is Joomla! CMS extension. Plugin which adds open graph information into website. | ⭐ 7 |
 | [PhocaCommander](https://github.com/PhocaCz/PhocaCommander) | Phoca Commander is Joomla! CMS extension. Compoent - dual pane file manager for managing files in Joomla! CMS. | ⭐ 6 |
 | [PhocaRestaurantMenu](https://github.com/PhocaCz/PhocaRestaurantMenu) | Phoca Restaurant Menu is Joomla! CMS extension. Component which displays restaurant menu on website. | ⭐ 4 |
+| [PhocaCollapse](https://github.com/PhocaCz/PhocaCollapse) | Phoca Collapse System Plugin is a Joomla! CMS Plugin. It adds the ability to collapse specific form field groups. So that they can be better ordered. | ⭐ 3 |
 | [PhocaGuestbook](https://github.com/PhocaCz/PhocaGuestbook) | Phoca Guestbook is Joomla! CMS extension. Component which displays guestbook and its entries on website. | ⭐ 3 |
 | [PhocaMaps](https://github.com/PhocaCz/PhocaMaps) | Phoca Maps is Joomla! CMS extension. Component which displays map on website. | ⭐ 3 |
 | [CustomCSS](https://github.com/PhocaCz/CustomCSS) | Custom CSS file for Joomla! administration template | ⭐ 3 |
@@ -34,7 +35,6 @@ Open collaboration is highly valued. Whether it involves fixing a bug, suggestin
 | [PhocaDownloadFinderPlugin](https://github.com/PhocaCz/PhocaDownloadFinderPlugin) | Phoca Download Finder Plugin is Joomla! CMS extension. Plugin which adds finder information of downloadable files in search results. | ⭐ 2 |
 | [PhocaCartSalesCountdownTimerModule](https://github.com/PhocaCz/PhocaCartSalesCountdownTimerModule) | Phoca Cart Sales Countdown Timer Module - a Joomla! CMS module which displays sales countdown timer - remaining days, hours and minutes of a special discount or sale event. | ⭐ 2 |
 | [PhocaCartCartModule](https://github.com/PhocaCz/PhocaCartCartModule) | Phoca Cart Cart Module is Joomla! CMS extension. Module which displays cart in module position. | ⭐ 2 |
-| [PhocaCollapse](https://github.com/PhocaCz/PhocaCollapse) | Phoca Collapse System Plugin is a Joomla! CMS Plugin. It adds the ability to collapse specific form field groups. So that they can be better ordered. | ⭐ 2 |
 | [PhocaGallery45](https://github.com/PhocaCz/PhocaGallery45) | Phoca Gallery - powerful image gallery for Joomla! CMS | ⭐ 2 |
 | [PhocaFont](https://github.com/PhocaCz/PhocaFont) | Phoca Font is Joomla! CMS extension. Component which sets external fonts on website. | ⭐ 2 |
 | [PhocaFavicon](https://github.com/PhocaCz/PhocaFavicon) | Phoca Favicon is Joomla! CMS extension. Component which sets favicon on website. | ⭐ 2 |
